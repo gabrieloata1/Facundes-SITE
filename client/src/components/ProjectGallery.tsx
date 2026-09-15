@@ -13,19 +13,19 @@ const projects: Project[] = [
     id: 1,
     title: "Instalação Residencial",
     description: "Sistema de ar condicionado split instalado em residência moderna",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310419663030558907/Z64VasJRm6CthezK7G28rQ/hero-ac-installation-jqUsLAAV43Z8sA9oYUQoh3.webp"
+    image: "/images/hero-ac-installation.jpg"
   },
   {
     id: 2,
     title: "Manutenção Profissional",
     description: "Serviço de manutenção preventiva em sistema comercial",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310419663030558907/Z64VasJRm6CthezK7G28rQ/ac-maintenance-service-dFgJ86qFKxdY6H4ZcXuHcz.webp"
+    image: "/images/ac-maintenance.jpg"
   },
   {
     id: 3,
     title: "Sistema Completo",
     description: "Instalação de sistema de climatização completo com unidade externa",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310419663030558907/Z64VasJRm6CthezK7G28rQ/modern-ac-system-CordNALjdStzndqpmLKNCT.webp"
+    image: "/images/ac-system.jpg"
   }
 ];
 

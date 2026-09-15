@@ -21,10 +21,10 @@ export default function Home() {
       <nav className="sticky top-0 z-50 bg-white border-b border-border">
         <div className="container mx-auto px-4 py-4 flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <img 
-              src="https://d2xsxph8kpxj0f.cloudfront.net/310419663030558907/Z64VasJRm6CthezK7G28rQ/facundes-logo_daea8873.webp" 
+            <img
+              src="/images/facundes-logo.svg"
               alt="Facundes Climatização Logo"
-              className="w-12 h-12 rounded-full object-cover"
+              className="w-12 h-12 rounded-full object-cover shadow-sm"
             />
             <div>
               <h1 className="text-lg font-bold text-primary">Facundes</h1>
@@ -101,7 +101,7 @@ export default function Home() {
             {/* Right Image */}
             <div className="relative h-96 md:h-full">
               <img
-                src="https://d2xsxph8kpxj0f.cloudfront.net/310419663030558907/Z64VasJRm6CthezK7G28rQ/hero-ac-installation-jqUsLAAV43Z8sA9oYUQoh3.webp"
+                src="/images/hero-ac-installation.jpg"
                 alt="Instalação de ar condicionado profissional"
                 className="w-full h-full object-cover rounded-lg shadow-lg"
               />
@@ -250,7 +250,7 @@ export default function Home() {
 
             <div className="relative h-96">
               <img
-                src="https://d2xsxph8kpxj0f.cloudfront.net/310419663030558907/Z64VasJRm6CthezK7G28rQ/ac-maintenance-service-dFgJ86qFKxdY6H4ZcXuHcz.webp"
+                src="/images/ac-maintenance.jpg"
                 alt="Técnico realizando manutenção"
                 className="w-full h-full object-cover rounded-lg shadow-lg"
               />
@@ -339,10 +339,10 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
             <div>
               <div className="flex items-center gap-3 mb-4">
-                <img 
-                  src="https://d2xsxph8kpxj0f.cloudfront.net/310419663030558907/Z64VasJRm6CthezK7G28rQ/facundes-logo_daea8873.webp" 
+                <img
+                  src="/images/facundes-logo.svg"
                   alt="Facundes Logo"
-                  className="w-10 h-10 rounded-full object-cover"
+                  className="w-10 h-10 rounded-full object-cover shadow-sm"
                 />
                 <div>
                   <h3 className="text-lg font-bold">Facundes</h3>
